@@ -1,0 +1,30 @@
+{
+ "title": "Sightline Notes",
+ "home": "https://chadwadden.ca/notes/",
+ "updated": "2026-12-15",
+ "items": [
+  {
+   "title": "Checking Learning Before It's Too Late",
+   "deck": "A quick look at formative assessment in secondary classrooms, focusing on checking learning while there is still time to act.",
+   "topic": "Formative assessment",
+   "date": "2026-12-15",
+   "url": "https://chadwadden.ca/notes/formative-assessment.html",
+   "standards": [
+    "3A",
+    "3B",
+    "2B"
+   ]
+  },
+  {
+   "title": "Watching, Talking, and Making: Using Three Sources Well",
+   "deck": "How observations, conversations, and products catch different parts of learning and help us spot outliers.",
+   "topic": "Observations, conversations and products",
+   "date": "2026-12-15",
+   "url": "https://chadwadden.ca/notes/observations-conversations-products.html",
+   "standards": [
+    "3A",
+    "1B"
+   ]
+  }
+ ]
+}
